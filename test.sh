@@ -1,4 +1,6 @@
 #!/bin/bash
+#execute this script inside the container standalone-hadoop
+
 # Create input file:
 mkdir input
 echo "Hello Hadoop Hello Linux" > input/file.txt
